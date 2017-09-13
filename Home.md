@@ -11,7 +11,7 @@ High level description of proposed solution:
  
 
 
-3 potential domain objects
+### 3 potential domain objects
  		Map
 			2 relationships with domain objects:
 				- can show user location on map
