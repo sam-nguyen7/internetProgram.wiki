@@ -27,27 +27,27 @@ High level description of proposed solution:
 		
 ### 3 potential human users for domain:
 
-####            	1. Logged in user
-####			3 goals: can view full profiles, can edit one’s profile, can join group
+####            1. Logged in user
+####		        3 goals: can view full profiles, can edit one’s profile, can join group
 ####			2 relationships: can ask admin to be added to group
 ####					  can request to be co-admin
 ####			2 relationships with domain objects:
 ####					- can put/view their location on map
 ####					- can join groups
-    ####        	2. Not logged in user
-	####		3 goals: can see overview of map, can see partial profiles, can sign up
-	####		2 relationships: can sign up to be logged in user
-	####				  can view partial bio of logged in user
-	####		2 relationships with domain objects:
-	####				- can view “spots” (which are people), and groups on map
-	####				- can see the number of people in a group
-		3. Admin user
-			3 goals: can create group, can remove user, can change group privacy
-			2 relationships: can add logged in user as co-admin
-					  can invite not logged in user to join via link to website
-			2 relationships with domain objects:
-					- can create the group
-					- can put group location on map
+####        	2. Not logged in user
+####		        3 goals: can see overview of map, can see partial profiles, can sign up
+####		        2 relationships: can sign up to be logged in user
+####				  can view partial bio of logged in user
+####		2 relationships with domain objects:
+####				- can view “spots” (which are people), and groups on map
+####				- can see the number of people in a group
+####		3. Admin user
+####			3 goals: can create group, can remove user, can change group privacy
+####			2 relationships: can add logged in user as co-admin
+####					  can invite not logged in user to join via link to website
+####			2 relationships with domain objects:
+####					- can create the group
+####					- can put group location on map
 
  
 
