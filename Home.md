@@ -12,18 +12,18 @@ High level description of proposed solution:
 
 
 ### 3 potential domain objects
- 		Map
-			2 relationships with domain objects:
-				- can show user location on map
-				- can show group location on map
-		User
-			2 relationships with domain objects:
-				- can be added/remove from group
-				- can be shown on Map
-		Groups
-			2 relationships with domain objects:
-				- can show full list of users
-				- can be shown as location on Map
+#### 		Map
+####			2 relationships with domain objects:
+####				- can show user location on map
+####				- can show group location on map
+####		User
+####			2 relationships with domain objects:
+####				- can be added/remove from group
+####				- can be shown on Map
+####		Groups
+####			2 relationships with domain objects:
+####				- can show full list of users
+####				- can be shown as location on Map
 		
 ### 3 potential human users for domain:
 
