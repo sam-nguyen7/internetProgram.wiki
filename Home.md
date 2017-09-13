@@ -25,7 +25,7 @@ High level description of proposed solution:
 				- can show full list of users
 				- can be shown as location on Map
 		
-3 potential human users for domain:
+### 3 potential human users for domain:
             	1. Logged in user
 			3 goals: can view full profiles, can edit one’s profile, can join group
 			2 relationships: can ask admin to be added to group
