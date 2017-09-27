@@ -4,5 +4,5 @@ In this Class Diagram, I have included the classes for each user as well as the 
 
 - (one to one)   1-1 
 - (one to many)  1-*
-- (many to many) **-**
+- (many to many)
 
