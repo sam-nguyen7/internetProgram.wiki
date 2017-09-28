@@ -6,3 +6,4 @@ In this Class Diagram, I have included the classes for each user as well as the 
 - (one to many)  1-*
 - (many to many)
 
+![](https://github.com/sam-nguyen7/internetProgram/blob/master/tckClassDiagram.JPG)
